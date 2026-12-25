@@ -1,37 +1,20 @@
-- repo: aixtoolbox
+- repo: raspbian_testing
+  subrepo: main
   srcname: lynx
-  visiblename: lynx
-  version: 2.9.2
-  origversion: 2.9.2-1
-  status: outdated
-  summary: A text-based Web browser.
-  licenses:
-    - GPLv2
-  categories:
-    - Applications/Internet
-- repo: haikuports_master
-  srcname: www-client/lynx
-  visiblename: www-client/lynx
-  version: 2.8.9rel.1
-  origversion: null
-  status: outdated
-  categories:
-    - www-client
-- repo: homebrew
-  srcname: lynx
+  binnames:
+    - lynx-common
+    - lynx
   visiblename: lynx
   version: 2.9.3
-  origversion: null
+  origversion: 2.9.3-2
   status: newest
-  summary: Text-based web browser
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.9.2
-  origversion: null
-  status: outdated
+  maintainers:
+    - pkg-lynx-maint@lists.alioth.debian.org
+    - abe@debian.org
+    - ametzler@debian.org
+    - riesebie@lxtec.de
+  categories:
+    - misc
 - repo: adelie_current
   subrepo: user
   srcname: lynx
@@ -71,6 +54,14 @@
     - sheila@vulpine.house
   licenses:
     - GPL-2.0-only
+- repo: gnuguix
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.9.2
+  origversion: null
+  status: outdated
+  summary: Text Web Browser
 - repo: adelie_current
   subrepo: user
   srcname: lynx
@@ -94,6 +85,17 @@
   licenses:
     - GPL-2.0-or-later
     - LGPL-2.0-or-later
+- repo: aixtoolbox
+  srcname: lynx
+  visiblename: lynx
+  version: 2.9.2
+  origversion: 2.9.2-1
+  status: outdated
+  summary: A text-based Web browser.
+  licenses:
+    - GPLv2
+  categories:
+    - Applications/Internet
 - repo: alpine_3_20
   subrepo: main
   srcname: lynx
@@ -120,6 +122,18 @@
     - sheila@vulpine.house
   licenses:
     - GPL-2.0-only
+- repo: aosc
+  srcname: app-web/lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.9.3
+  origversion: 1:2.9.3
+  status: newest
+  summary: Text-based browser for the World Wide Web
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - web
 - repo: alpine_3_20
   subrepo: main
   srcname: lynx
@@ -159,21 +173,6 @@
     - sheila@vulpine.house
   licenses:
     - GPL-2.0-only
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: lynx
-  binnames:
-    - lynx-common
-    - lynx
-  visiblename: lynx
-  version: 2.9.2
-  origversion: 2.9.2-1+apertis0
-  status: outdated
-  maintainers:
-    - pkg-lynx-maint@lists.alioth.debian.org
-    - abe@debian.org
-    - ametzler@debian.org
-    - riesebie@lxtec.de
 - repo: alpine_3_21
   subrepo: main
   srcname: lynx
@@ -276,6 +275,17 @@
   summary: Cross-platform text-based browser
   maintainers:
     - sheila@vulpine.house
+  licenses:
+    - GPL-2.0-only
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.9.3
+  origversion: 2.9.3-2
+  status: newest
+  summary: A text browser for the World Wide Web
   licenses:
     - GPL-2.0-only
 - repo: alpine_3_24
@@ -317,23 +327,6 @@
     - sheila@vulpine.house
   licenses:
     - GPL-2.0-only
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lynx
-  binnames:
-    - lynx-common
-    - lynx
-  visiblename: lynx
-  version: 2.9.3
-  origversion: 2.9.3-2
-  status: newest
-  maintainers:
-    - pkg-lynx-maint@lists.alioth.debian.org
-    - abe@debian.org
-    - ametzler@debian.org
-    - riesebie@lxtec.de
-  categories:
-    - misc
 - repo: alpine_3_25
   subrepo: main
   srcname: lynx
@@ -433,18 +426,17 @@
     - GPLv2
   categories:
     - Networking/WWW
-- repo: aosc
-  srcname: app-web/lynx
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lynx
   binname: lynx
   visiblename: lynx
   version: 2.9.3
-  origversion: 1:2.9.3
+  origversion: 2.9.3-2
   status: newest
-  summary: Text-based browser for the World Wide Web
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - web
+  summary: A text browser for the World Wide Web
+  licenses:
+    - GPL-2.0-only
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: lynx
@@ -486,6 +478,21 @@
   visiblename: lynx
   version: 2.9.0dev.12
   origversion: 2.9.0dev.12-1+apertis0
+  status: outdated
+  maintainers:
+    - pkg-lynx-maint@lists.alioth.debian.org
+    - abe@debian.org
+    - ametzler@debian.org
+    - riesebie@lxtec.de
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: lynx
+  binnames:
+    - lynx-common
+    - lynx
+  visiblename: lynx
+  version: 2.9.2
+  origversion: 2.9.2-1+apertis0
   status: outdated
   maintainers:
     - pkg-lynx-maint@lists.alioth.debian.org
@@ -541,6 +548,17 @@
   summary: A text browser for the World Wide Web
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_24_05
+  srcname: lynx
+  visiblename: lynx
+  version: 2.9.0dev.12
+  origversion: null
+  status: outdated
+  summary: A text-mode web browser
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
 - repo: centos_stream_10
   subrepo: AppStream
   srcname: lynx
@@ -778,6 +796,23 @@
     - riesebie@lxtec.de
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lynx
+  binnames:
+    - lynx-common
+    - lynx
+  visiblename: lynx
+  version: 2.9.3
+  origversion: 2.9.3-2
+  status: newest
+  maintainers:
+    - pkg-lynx-maint@lists.alioth.debian.org
+    - abe@debian.org
+    - ametzler@debian.org
+    - riesebie@lxtec.de
+  categories:
+    - misc
 - repo: exherbo
   subrepo: arbor
   srcname: net-www/lynx
@@ -952,14 +987,6 @@
     - GPL-2
   categories:
     - www-client
-- repo: gnuguix
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.9.2
-  origversion: null
-  status: outdated
-  summary: Text Web Browser
 - repo: gobolinux
   srcname: Lynx
   visiblename: Lynx
@@ -969,6 +996,40 @@
   summary: Fully-featured, text-based World Wide Web browser.
   licenses:
     - GNU General Public License (GPL)
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.9.3
+  origversion: 2.9.3-2
+  status: newest
+  summary: A text browser for the World Wide Web
+  licenses:
+    - spdx:GPL-2.0-or-later
+- repo: haikuports_master
+  srcname: www-client/lynx
+  visiblename: www-client/lynx
+  version: 2.8.9rel.1
+  origversion: null
+  status: outdated
+  categories:
+    - www-client
+- repo: homebrew
+  srcname: lynx
+  visiblename: lynx
+  version: 2.9.3
+  origversion: null
+  status: newest
+  summary: Text-based web browser
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.9.2
+  origversion: null
+  status: outdated
 - repo: kali_rolling
   subrepo: main
   srcname: lynx
@@ -1025,18 +1086,6 @@
     - GPL-2
   categories:
     - www-client
-- repo: openbsd
-  srcname: www/lynx
-  binname: lynx
-  visiblename: www/lynx
-  version: 2.9.3
-  origversion: 2.9.3p0
-  status: newest
-  summary: text web browser
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - www
 - repo: liguros_develop
   srcname: www-client/lynx
   visiblename: www-client/lynx
@@ -1105,50 +1154,6 @@
   summary: A text browser for the World Wide Web
   licenses:
     - GPL-2.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.9.3
-  origversion: 2.9.3-2
-  status: newest
-  summary: A text browser for the World Wide Web
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.9.3
-  origversion: 2.9.3-2
-  status: newest
-  summary: A text browser for the World Wide Web
-  licenses:
-    - GPL-2.0-only
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.9.3
-  origversion: 2.9.3-2
-  status: newest
-  summary: A text browser for the World Wide Web
-  licenses:
-    - spdx:GPL-2.0-or-later
-- repo: nix_stable_24_05
-  srcname: lynx
-  visiblename: lynx
-  version: 2.9.0dev.12
-  origversion: null
-  status: outdated
-  summary: A text-mode web browser
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
 - repo: nix_stable_24_11
   srcname: lynx
   visiblename: lynx
@@ -1215,6 +1220,18 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
+- repo: openbsd
+  srcname: www/lynx
+  binname: lynx
+  visiblename: www/lynx
+  version: 2.9.3
+  origversion: 2.9.3p0
+  status: newest
+  summary: text web browser
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - www
 - repo: openeuler_24_09
   srcname: lynx
   binnames:
@@ -1231,6 +1248,18 @@
     - GPLv2
   categories:
     - Unspecified
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: lynx
+  visiblename: lynx
+  version: 2.9.0
+  origversion: 2.9.0-bp156.2.1
+  status: outdated
+  summary: A Text-Based WWW Browser
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Productivity/Networking/Web/Browsers
 - repo: openeuler_25_03
   srcname: lynx
   binnames:
@@ -1453,18 +1482,23 @@
     - GPL-2.0-only
   categories:
     - Productivity/Networking/Web/Browsers
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
+- repo: raspbian_stable
+  subrepo: main
   srcname: lynx
+  binnames:
+    - lynx-common
+    - lynx
   visiblename: lynx
-  version: 2.9.0
-  origversion: 2.9.0-bp156.2.1
+  version: 2.9.2
+  origversion: 2.9.2-1
   status: outdated
-  summary: A Text-Based WWW Browser
-  licenses:
-    - GPL-2.0-only
+  maintainers:
+    - pkg-lynx-maint@lists.alioth.debian.org
+    - abe@debian.org
+    - ametzler@debian.org
+    - riesebie@lxtec.de
   categories:
-    - Productivity/Networking/Web/Browsers
+    - misc
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: lynx
@@ -1559,7 +1593,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: lynx
   binnames:
     - lynx-common
@@ -1576,7 +1610,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: lynx
   binnames:
     - lynx-common
@@ -1703,40 +1737,6 @@
   version: 2.9.0dev.12
   origversion: 2.9.0dev.12-1
   status: outdated
-  maintainers:
-    - pkg-lynx-maint@lists.alioth.debian.org
-    - abe@debian.org
-    - ametzler@debian.org
-    - riesebie@lxtec.de
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: lynx
-  binnames:
-    - lynx-common
-    - lynx
-  visiblename: lynx
-  version: 2.9.2
-  origversion: 2.9.2-1
-  status: outdated
-  maintainers:
-    - pkg-lynx-maint@lists.alioth.debian.org
-    - abe@debian.org
-    - ametzler@debian.org
-    - riesebie@lxtec.de
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: lynx
-  binnames:
-    - lynx-common
-    - lynx
-  visiblename: lynx
-  version: 2.9.3
-  origversion: 2.9.3-2
-  status: newest
   maintainers:
     - pkg-lynx-maint@lists.alioth.debian.org
     - abe@debian.org
@@ -2092,109 +2092,25 @@
   summary: A text browser for the World Wide Web
   maintainers:
     - wonkru-dev@proton.me
-- repo: eurolinux_9
-  subrepo: appstream
+- repo: cygwin
   srcname: lynx
-  binnames:
-    - lynx
-    - lynx-debuginfo
-    - lynx-debugsource
-  visiblename: lynx
+  binname: lynx-debuginfo
+  visiblename: lynx-debuginfo
   version: 2.8.9
-  origversion: 2.8.9-18.el9
+  origversion: 2.8.9-13
   status: outdated
   summary: A text-based Web browser
-  licenses:
-    - GPLv2
+  maintainers:
+    - corinna.vinschen@cygwin
   categories:
-    - Unspecified
+    - Debug
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: lynx
-  binnames:
-    - lynx
-    - lynx-debuginfo
-    - lynx-debugsource
-  visiblename: lynx
-  version: 2.8.9
-  origversion: 2.8.9-19.el9
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: lynx
-  binnames:
-    - lynx
-    - lynx-debuginfo
-    - lynx-debugsource
-  visiblename: lynx
-  version: 2.8.9
-  origversion: 2.8.9-20.el9
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: lynx
-  binnames:
-    - lynx
-    - lynx-debuginfo
-    - lynx-debugsource
-  visiblename: lynx
-  version: 2.8.9
-  origversion: 2.8.9-18.el9
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: lynx
-  binnames:
-    - lynx
-    - lynx-debuginfo
-    - lynx-debugsource
-  visiblename: lynx
-  version: 2.8.9
-  origversion: 2.8.9-20.el9
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
+- repo: eurolinux_8
+  subrepo: powertools
   srcname: lynx
   visiblename: lynx
   version: 2.8.9
-  origversion: 2.8.9-4.amzn2
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Applications/Internet
-  vulnerable: true
-- repo: centos_7
-  subrepo: os
-  srcname: lynx
-  visiblename: lynx
-  version: 2.8.8-dev15
-  origversion: 2.8.8-0.3.dev15.el7
+  origversion: 2.8.9-2.el8
   status: outdated
   summary: A text-based Web browser
   licenses:
@@ -2207,7 +2123,37 @@
   srcname: lynx
   visiblename: lynx
   version: 2.8.9
-  origversion: 2.8.9-2.el8
+  origversion: 2.8.9-4.el8
+  status: outdated
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: lynx
+  binnames:
+    - lynx
+    - lynx-debuginfo
+    - lynx-debugsource
+  visiblename: lynx
+  version: 2.8.9
+  origversion: 2.8.9-18.el9
+  status: outdated
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: lynx
+  visiblename: lynx
+  version: 2.8.8-dev15
+  origversion: 2.8.8-0.3.dev15.el7
   status: outdated
   summary: A text-based Web browser
   licenses:
@@ -2230,15 +2176,6 @@
   categories:
     - Applications/Internet
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.8.7
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: almalinux_9
   subrepo: AppStream
   srcname: lynx
@@ -2257,33 +2194,6 @@
     - GPLv2
   categories:
     - Unspecified
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.8.8
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.8.8
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: lynx
-  binname: lynx
-  visiblename: lynx
-  version: 2.8.8
-  origversion: null
-  status: legacy
   vulnerable: true
 - repo: alpine_3_18
   subrepo: main
@@ -2400,6 +2310,18 @@
   version: 2.8.8
   origversion: 2.8.8-0.3.dev15.amzn2
   status: legacy
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Applications/Internet
+  vulnerable: true
+- repo: amazon_2
+  srcname: lynx
+  visiblename: lynx
+  version: 2.8.9
+  origversion: 2.8.9-4.amzn2
+  status: outdated
   summary: A text-based Web browser
   licenses:
     - GPLv2
@@ -2527,19 +2449,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: powertools
-  srcname: lynx
-  visiblename: lynx
-  version: 2.8.9
-  origversion: 2.8.9-4.el8
-  status: outdated
-  summary: A text-based Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Applications/Internet
-  vulnerable: true
 - repo: cygwin
   srcname: lynx
   binname: lynx
@@ -2553,18 +2462,73 @@
   categories:
     - Web
   vulnerable: true
-- repo: cygwin
+- repo: eurolinux_9
+  subrepo: appstream
   srcname: lynx
-  binname: lynx-debuginfo
-  visiblename: lynx-debuginfo
+  binnames:
+    - lynx
+    - lynx-debuginfo
+    - lynx-debugsource
+  visiblename: lynx
   version: 2.8.9
-  origversion: 2.8.9-13
+  origversion: 2.8.9-19.el9
   status: outdated
   summary: A text-based Web browser
-  maintainers:
-    - corinna.vinschen@cygwin
+  licenses:
+    - GPLv2
   categories:
-    - Debug
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: lynx
+  binnames:
+    - lynx
+    - lynx-debuginfo
+    - lynx-debugsource
+  visiblename: lynx
+  version: 2.8.9
+  origversion: 2.8.9-20.el9
+  status: outdated
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: lynx
+  binnames:
+    - lynx
+    - lynx-debuginfo
+    - lynx-debugsource
+  visiblename: lynx
+  version: 2.8.9
+  origversion: 2.8.9-18.el9
+  status: outdated
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: lynx
+  binnames:
+    - lynx
+    - lynx-debuginfo
+    - lynx-debugsource
+  visiblename: lynx
+  version: 2.8.9
+  origversion: 2.8.9-20.el9
+  status: outdated
+  summary: A text-based Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: freebsd
   srcname: japanese/lynx
@@ -2578,6 +2542,42 @@
     - cqg00620@nifty.ne.jp
   categories:
     - japanese
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.8.7
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.8.8
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.8.8
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: lynx
+  binname: lynx
+  visiblename: lynx
+  version: 2.8.8
+  origversion: null
+  status: legacy
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: lynx
